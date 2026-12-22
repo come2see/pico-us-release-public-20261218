@@ -22,8 +22,8 @@ android {
         applicationId 'io.github.come2see.releasefixture.publicapp'
         minSdk 29
         targetSdk 35
-        versionCode 3
-        versionName 'V1.0.1'
+        versionCode 4
+        versionName 'V1.0.2'
         buildConfigField 'int', 'COUNTER_STEP', '1'
         buildConfigField 'String', 'FIXTURE_KIND', '"PUBLIC"'
     }
