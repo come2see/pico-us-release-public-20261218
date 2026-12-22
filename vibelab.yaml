@@ -36,9 +36,9 @@ app:
 
 version:
   # Required, max 50 characters (e.g. "1.0.0")
-  name: "V1.0.0"
+  name: "V1.0.1"
   # Required, max 1000 characters
-  notes: "US release regression: initial release."
+  notes: "US release regression: version update."
 
 build:
   # Required: https://github.com/<owner>/<repo>

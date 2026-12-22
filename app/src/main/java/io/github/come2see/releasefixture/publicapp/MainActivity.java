@@ -7,7 +7,7 @@ import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-/** A native 2D release fixture with no network, service, or runtime permission. */
+/** A native 2D release fixture with no network, service, or runtime permission. Used for US release regression. */
 public final class MainActivity extends Activity {
     private int count;
 
